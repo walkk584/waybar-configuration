@@ -1,0 +1,2 @@
+# waybar-configuration
+waybar configuration
